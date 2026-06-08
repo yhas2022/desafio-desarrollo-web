@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Simuladores Interactivos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main-wrapper">
+    <header>
+        <h1>Plataforma de Simuladores Matemáticos</h1>
+        <p class="subtitle">Desafío Técnico de Programación Web</p>
+    </header>
+
+    <section class="container">
+        <h2>Ejercicio 1: Transferencia de Calor (Ley de Enfriamiento)</h2>
+        <p class="descripcion">Calcula la temperatura final de un objeto tras transcurrir un tiempo (t) dentro de una atmósfera constante.</p>
+        
+        <div class="formula-box">
+            <span class="math-italic">T = T<sub>S</sub> + (T<sub>0</sub> - T<sub>S</sub>) · e<sup>-k · t</sup></span>
+        </div>
+
+        <form id="form-calor" onsubmit="return false;">
+            <div class="seccion-card">
+                <h3>Parámetros Térmicos</h3>
+                <div class="grupo-inputs">
+                    <div class="campo">
+                        <label for="ts">Temp. Entorno (T<sub>S</sub>) °F:</label>
+                        <input type="number" id="ts" value="38" required>
+                    </div>
+                    <div class="campo">
+                        <label for="t0">Temp. Inicial (T<sub>0</sub>) °F:</label>
+                        <input type="number" id="t0" value="120" required>
+                    </div>
+                </div>
+                <div class="grupo-inputs">
+                    <div class="campo">
+                        <label for="k_const">Constante de Enfriamiento (k):</label>
+                        <input type="number" id="k_const" value="0.45" step="0.01" min="0" required>
+                    </div>
+                    <div class="campo">
+                        <label for="t_time">Tiempo transcurrido (t) Horas:</label>
+                        <input type="number" id="t_time" value="3" step="0.1" min="0" required>
+                    </div>
+                </div>
+            </div>
+            <button type="button" id="btn-calcular-calor">Ejecutar Simulación Térmica</button>
+        </form>
+
+        <div class="seccion-total">
+            <h3>Temperatura Final Obtenida</h3>
+            <div id="resultado-calor" class="pantalla-total">-- °F</div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>Ejercicio 2: Calculador de Combinaciones Complejas (Caso Sorteo)</h2>
+        <p class="descripcion">Calcula el total de combinaciones posibles para un sorteo simultáneo en dos grupos independientes.</p>
+        
+        <div class="formula-box">
+            <span class="math-italic">C(n, r) = </span>
+            <div class="fraction">
+                <span class="numerator">n!</span>
+                <span class="denominator">r! · (n - r)!</span>
+            </div>
+        </div>
+
+        <form id="form-combinaciones" onsubmit="return false;">
+            <div class="seccion-card">
+                <h3>Grupo 1 (Ej: Números Principales)</h3>
+                <div class="grupo-inputs">
+                    <div class="campo">
+                        <label for="n1">Total objetos (n₁):</label>
+                        <input type="number" id="n1" value="59" min="0" required>
+                    </div>
+                    <div class="campo">
+                        <label for="r1">Elementos a elegir (r₁):</label>
+                        <input type="number" id="r1" value="5" min="0" required>
+                    </div>
+                </div>
+                <div id="badge-c1" class="badge-parcial">C(59, 5) = Esperando...</div>
+            </div>
+
+            <div class="seccion-card">
+                <h3>Grupo 2 (Ej: Bola Especial)</h3>
+                <div class="grupo-inputs">
+                    <div class="campo">
+                        <label for="n2">Total objetos (n₂):</label>
+                        <input type="number" id="n2" value="35" min="0" required>
+                    </div>
+                    <div class="campo">
+                        <label for="r2">Elementos a elegir (r₂):</label>
+                        <input type="number" id="r2" value="1" min="0" required>
+                    </div>
+                </div>
+                <div id="badge-c2" class="badge-parcial">C(35, 1) = Esperando...</div>
+            </div>
+
+            <button type="button" id="btn-calcular-comb">Calcular Combinaciones Totales</button>
+        </form>
+
+        <div class="seccion-total">
+            <h3>Resultado Final de la Ecuación</h3>
+            <p class="subtexto">Producto matemático de ambos grupos independientes (Grupo 1 × Grupo 2):</p>
+            <div id="resultado-comb" class="pantalla-total">Esperando cálculo...</div>
+        </div>
+    </section>
+</div>
+
+<script src="java/script.js"></script>
+</body>
+</html>

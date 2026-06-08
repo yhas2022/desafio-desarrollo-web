@@ -1,0 +1,255 @@
+/* Reset Estándar y Definición de Variables Neón */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Control riguroso del Box Model estándar */
+}
+
+:root {
+    --bg-main: #06060c;
+    --bg-card: #0f0f1e;
+    --bg-inner: #040409;
+    --neon-cyan: #00f0ff;
+    --neon-purple: #bd00ff;
+    --neon-green: #39ff14;
+    --neon-red: #ff3333;
+    --glow-cyan: 0 0 12px #00f0ff;
+    --glow-purple: 0 0 12px #bd00ff;
+    --glow-green: 0 0 15px #39ff14;
+    --text-primary: #e2e2fe;
+    --text-muted: #8e8ebc;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+.main-wrapper {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+header .subtitle {
+    color: var(--neon-cyan);
+    text-shadow: var(--glow-cyan);
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* Estructura de Contenedores Principales */
+.container {
+    background-color: var(--bg-card);
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid var(--neon-purple);
+    box-shadow: 0 0 25px rgba(189, 0, 255, 0.2), inset 0 0 15px rgba(189, 0, 255, 0.05);
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: var(--neon-cyan);
+    text-shadow: var(--glow-cyan);
+    font-size: 1.35em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.descripcion {
+    color: var(--text-muted);
+    font-size: 0.95em;
+    margin-bottom: 20px;
+}
+
+/* Renderizado prolijo de Fórmulas Matemáticas */
+.formula-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-inner);
+    padding: 14px;
+    border-radius: 12px;
+    margin: 15px 0 25px 0;
+    font-size: 1.35em;
+    border: 1px solid var(--neon-cyan);
+    box-shadow: var(--glow-cyan);
+}
+
+.math-italic {
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.fraction {
+    display: inline-flex;
+    flex-direction: column;
+    text-align: center;
+    vertical-align: middle;
+    margin-left: 6px;
+    font-family: 'Times New Roman', serif;
+}
+
+.numerator {
+    border-bottom: 2px solid #ffffff;
+    padding: 0 8px;
+}
+
+.denominator {
+    padding: 2px 8px 0 8px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--neon-purple), var(--neon-cyan), transparent);
+    margin: 25px 0;
+}
+
+/* Tarjetas de Formulario Internas */
+.seccion-card {
+    background-color: var(--bg-inner);
+    border: 1px solid rgba(0, 240, 255, 0.25);
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.seccion-card h3 {
+    margin-bottom: 15px;
+    font-size: 1em;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.grupo-inputs {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.campo label {
+    font-size: 0.85em;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+/* Inputs de Formulario Modernizados */
+input[type="number"] {
+    padding: 12px;
+    border: 1px solid #252545;
+    border-radius: 10px;
+    font-size: 1.1em;
+    color: #ffffff;
+    background-color: #080812;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    width: 100%;
+}
+
+input[type="number"]:focus {
+    border-color: var(--neon-purple);
+    box-shadow: var(--glow-purple);
+    outline: none;
+}
+
+/* Botones con Degradado Cyberpunk */
+button {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(45deg, #bd00ff, #00f0ff);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+    transition: transform 0.1s, box-shadow 0.2s;
+}
+
+button:hover {
+    box-shadow: 0 0 22px rgba(189, 0, 255, 0.5), 0 0 22px rgba(0, 240, 255, 0.5);
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+/* Bloques de Resultados y Badges */
+.badge-parcial {
+    font-family: 'Courier New', monospace;
+    font-size: 1em;
+    font-weight: bold;
+    color: var(--neon-green);
+    background-color: rgba(57, 255, 20, 0.08);
+    border: 1px solid rgba(57, 255, 20, 0.3);
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.seccion-total {
+    margin-top: 25px;
+    background-color: var(--bg-inner);
+    border: 2px solid var(--neon-green);
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: inset 0 0 15px rgba(57, 255, 20, 0.05);
+}
+
+.seccion-total h3 {
+    font-size: 1.1em;
+    color: #ffffff;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.subtexto {
+    font-size: 0.8em;
+    margin-bottom: 15px;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.pantalla-total {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--neon-green);
+    text-shadow: var(--glow-green);
+    text-align: center;
+    background-color: #020205;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(57, 255, 20, 0.3);
+    word-break: break-all;
+}
